@@ -1,0 +1,26 @@
+pipeline {
+    agent any
+
+    stages {
+        stage('build') {
+            steps {
+                echo "build completed"
+            }
+        }
+         stage('created folder') {
+            steps {
+                 sh "mkdir -p devops"
+                 
+            }
+        }
+         
+    }
+    post{
+        success{
+            echo "folder created successfully"
+        }
+        failure{
+            echo "folder not created"
+        }
+    }
+}

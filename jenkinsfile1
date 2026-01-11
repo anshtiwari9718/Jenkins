@@ -1,0 +1,22 @@
+ pipeline {
+    agent any
+
+    stages {
+        stage('Name') {
+            steps {
+                echo "anshtiwari"
+            }
+        }
+         stage('location') {
+            steps {
+                echo "delhi"
+            }
+        }
+         stage('age') {
+            steps {
+                echo '20'
+            }
+        }
+    }
+}
+
